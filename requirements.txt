@@ -1,0 +1,9 @@
+pykan
+neurokit2
+mne
+numpy
+pandas
+scipy
+sympy
+matplotlib
+torch
