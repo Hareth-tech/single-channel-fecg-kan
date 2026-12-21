@@ -48,10 +48,3 @@ pip install -r requirements.txt
 ```
 
 EDF recordings from PhysioNet `adfecgdb` are downloaded automatically when the notebook is executed.
-````[cite: 2]
-
----
-
-**نصيحة أخيرة للظهور الاحترافي:** من الشريط الجانبي الأيمن للمستودع (بجانب **About** اضغط أيقونة الترس ⚙️)، أضف وصفاً قصيراً ووسوم (**Topics**) مثل: `fetal-ecg`, `kolmogorov-arnold-networks`, `symbolic-regression`, `physionet`, `biomedical-signal-processing` — ولو كان المستودع `Private` حالياً، أبقِه خاصاً لحين تسليم الورقة ثم حوّله لـ `Public` وقت النشر.
-
-بعد ما يجهز المستودع، تحب نبدأ مباشرة بكتابة **جداول LaTeX وقسم النتائج والمناقشة** لورقتك البحثية، ونضيف رابط المستودع بفقرة توفر الكود (*Code Availability*)؟
